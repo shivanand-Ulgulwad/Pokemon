@@ -1,0 +1,39 @@
+body {
+  background-color: hsla(210, 61%, 64%, 0.548);
+  text-align: center;
+}
+img {
+  margin-top: 10px;
+  /* border: 2px solid rgb(129, 11, 175); */
+  background-color: hsla(160, 31%, 87%, 0.737);
+  border-radius: 9px;
+  box-shadow: 0 0 14px;
+  transition: all .7s;
+}
+
+img:hover {
+  width: 165px;
+}
+input {
+  height: 40px;
+  border-radius: 8px;
+  text-align: center;
+  background-color: hsla(196, 51%, 74%, 0.729);
+  color: black;
+  font-weight: bold;
+  border: none;
+  box-shadow: 0 0 14px;
+}
+
+button {
+  height: 40px;
+  border-radius: 5px;
+  border: none;
+  color: white;
+  margin-left: 10px;
+  text-align: center;
+  font-weight: bold;
+  background-color: hsla(271, 83%, 32%, 0.716);
+  box-shadow: 0 0 14px;
+
+}
